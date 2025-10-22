@@ -1,0 +1,8 @@
+pylint
+pytest
+autopep8
+jupyterlab
+numpy
+pytype
+typing
+pint
